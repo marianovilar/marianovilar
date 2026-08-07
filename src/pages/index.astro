@@ -2,23 +2,136 @@
 ---
 
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <title>Mariano Vilar</title>
-  </head>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mariano Vilar</title>
 
-  <body>
-    <h1>Mariano Vilar</h1>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 
-    <p>
-      Profesor de Literatura · Investigador en Humanidades e Inteligencia Artificial
-    </p>
+  <style>
+    :root{
+      --text:#1a1a1a;
+      --muted:#666;
+      --line:#e6e6e6;
+    }
 
-    <ul>
-      <li><a href="#">Publicaciones</a></li>
-      <li><a href="#">CV</a></li>
-      <li><a href="https://github.com/marianovilar">GitHub</a></li>
-      <li><a href="mailto:tuemail@ejemplo.com">Contacto</a></li>
-    </ul>
-  </body>
+    *{
+      box-sizing:border-box;
+    }
+
+    body{
+      margin:0;
+      font-family:Inter,sans-serif;
+      color:var(--text);
+      background:white;
+    }
+
+    main{
+      max-width:760px;
+      margin:0 auto;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      padding:3rem;
+    }
+
+    h1{
+      font-size:3.2rem;
+      font-weight:700;
+      margin:0;
+      letter-spacing:-1px;
+    }
+
+    .subtitle{
+      margin-top:.6rem;
+      color:var(--muted);
+      font-size:1.1rem;
+    }
+
+    p{
+      margin-top:2.5rem;
+      line-height:1.8;
+      font-size:1.08rem;
+    }
+
+    hr{
+      border:none;
+      border-top:1px solid var(--line);
+      margin:3rem 0;
+    }
+
+    nav{
+      display:flex;
+      flex-wrap:wrap;
+      gap:1.5rem;
+    }
+
+    a{
+      color:#111;
+      text-decoration:none;
+      border-bottom:1px solid transparent;
+      transition:.2s;
+    }
+
+    a:hover{
+      border-color:#111;
+    }
+
+    footer{
+      margin-top:4rem;
+      color:#888;
+      font-size:.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<main>
+
+<h1>Mariano Vilar</h1>
+
+<div class="subtitle">
+Doctor en Literatura · Humanidades e Inteligencia Artificial
+</div>
+
+<p>
+Mariano Vilar es doctor en Literatura por la Universidad de Buenos Aires.
+Es docente en Letras (UBA) y en la Licenciatura en Lengua y Literatura de la
+Escuela de Formación Continua de la UNLaM.
+</p>
+
+<hr>
+
+<nav>
+
+<a href="https://www.youtube.com/@hotelabismo" target="_blank">
+YouTube
+</a>
+
+<a href="http://revistaluthor.com.ar/" target="_blank">
+Revista Luthor
+</a>
+
+<a href="https://www.421.news/author/marianovilar/" target="_blank">
+Revista 421
+</a>
+
+<a href="https://uba.academia.edu/MarianoVilar" target="_blank">
+Academia.edu
+</a>
+
+</nav>
+
+<footer>
+© 2026 Mariano Vilar
+</footer>
+
+</main>
+
+</body>
 </html>
