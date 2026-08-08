@@ -13,9 +13,11 @@
 
   <style>
     :root{
-      --text:#1a1a1a;
-      --muted:#666;
-      --line:#e6e6e6;
+      --text:#f3f3f6;
+      --muted:#a6a6b8;
+      --line:rgba(255, 255, 255, 0.12);
+      --accent:#e8af74;
+      --accent-hover:#ffd09b;
     }
 
     *{
@@ -26,28 +28,40 @@
       margin:0;
       font-family:Inter,sans-serif;
       color:var(--text);
-      background:white;
+      background: #0a0a0c url('/background.png') no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     main{
-      max-width:760px;
-      margin:0 auto;
-      min-height:100vh;
+      max-width:680px;
+      width: 100%;
+      margin:2rem 1.5rem;
       display:flex;
       flex-direction:column;
       justify-content:center;
-      padding:3rem;
+      padding:4rem 3.5rem;
+      background: rgba(10, 10, 12, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
     }
 
     h1{
-      font-size:3.2rem;
+      font-size:3rem;
       font-weight:700;
       margin:0;
       letter-spacing:-1px;
+      line-height:1.2;
     }
 
     .nick{
-      font-size: 1.8rem;
+      font-size: 1.6rem;
       font-weight: 300;
       color: var(--muted);
       margin-left: 0.8rem;
@@ -56,21 +70,23 @@
     }
 
     .subtitle{
-      margin-top:.6rem;
+      margin-top:.8rem;
       color:var(--muted);
-      font-size:1.1rem;
+      font-size:1.15rem;
+      font-weight: 400;
     }
 
     p{
-      margin-top:2.5rem;
+      margin-top:2rem;
       line-height:1.8;
-      font-size:1.08rem;
+      font-size:1.1rem;
+      font-weight: 300;
     }
 
     hr{
       border:none;
       border-top:1px solid var(--line);
-      margin:3rem 0;
+      margin:2.5rem 0;
     }
 
     nav{
@@ -80,20 +96,44 @@
     }
 
     a{
-      color:#111;
+      color:var(--accent);
       text-decoration:none;
       border-bottom:1px solid transparent;
       transition:.2s;
     }
 
     a:hover{
-      border-color:#111;
+      color:var(--accent-hover);
+      border-color:var(--accent-hover);
     }
 
     footer{
-      margin-top:4rem;
-      color:#888;
+      margin-top:3.5rem;
+      color:#666;
       font-size:.9rem;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 2.5rem 2rem;
+        margin: 1.5rem 1rem;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+      .nick {
+        font-size: 1.2rem;
+        display: block;
+        margin-left: 0;
+        margin-top: 0.3rem;
+      }
+      p {
+        font-size: 1.05rem;
+        margin-top: 1.5rem;
+      }
+      hr {
+        margin: 2rem 0;
+      }
     }
   </style>
 </head>
