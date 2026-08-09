@@ -1,0 +1,186 @@
+---
+---
+
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Libros y traducciones - Mariano Vilar</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --text:#f3f3f6;
+      --muted:#a6a6b8;
+      --line:rgba(255, 255, 255, 0.12);
+      --accent:#e8af74;
+      --accent-hover:#ffd09b;
+    }
+
+    *{
+      box-sizing:border-box;
+    }
+
+    body{
+      margin:0;
+      font-family:Inter,sans-serif;
+      color:var(--text);
+      background: #0a0a0c url('/background.png') no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    main{
+      max-width:680px;
+      width: 100%;
+      margin:2rem 1.5rem;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      padding:4rem 3.5rem;
+      background: rgba(10, 10, 12, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+    }
+
+    h1{
+      font-size:2.8rem;
+      font-weight:700;
+      margin:0;
+      letter-spacing:-1px;
+      line-height:1.2;
+    }
+
+    h2{
+      font-size:1.6rem;
+      font-weight:600;
+      margin:2.5rem 0 1.2rem 0;
+      color: var(--accent);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 0.5rem;
+    }
+
+    .book-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .book-item {
+      line-height: 1.7;
+      font-size: 1.05rem;
+      font-weight: 300;
+    }
+
+    .book-title {
+      font-style: italic;
+      color: #fff;
+      font-weight: 400;
+    }
+
+    .book-meta {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 0.3rem;
+    }
+
+    hr{
+      border:none;
+      border-top:1px solid var(--line);
+      margin:2.5rem 0;
+    }
+
+    a.back-link{
+      color:var(--accent);
+      text-decoration:none;
+      border-bottom:1px solid transparent;
+      transition:.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.05rem;
+      font-weight: 400;
+      align-self: flex-start;
+    }
+
+    a.back-link:hover{
+      color:var(--accent-hover);
+      border-color:var(--accent-hover);
+    }
+
+    footer{
+      margin-top:3.5rem;
+      color:#666;
+      font-size:.9rem;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 2.5rem 2rem;
+        margin: 1.5rem 1rem;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+      h2 {
+        font-size: 1.4rem;
+      }
+      .book-item {
+        font-size: 1rem;
+      }
+      hr {
+        margin: 2rem 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main>
+
+<a href="/" class="back-link">← Volver al inicio</a>
+
+<h1 style="margin-top: 1.5rem;">Libros y traducciones</h1>
+
+<h2>Traducciones principales</h2>
+<ul class="book-list">
+  <li class="book-item">
+    Valla, Lorenzo. 2023. <span class="book-title">Sobre el placer y el verdadero bien</span>. Edición bilingüe latín-español. Traducido por Mariano Vilar. Winograd.
+    <span class="book-meta">ISBN: 978-987-4472-19-9</span>
+  </li>
+  <li class="book-item">
+    Valla, Lorenzo. 2025. <span class="book-title">Sobre el libre albedrío. Sobre la profesión de los religiosos</span>. Editado por Mariano Vilar. Las Cuarenta.
+    <span class="book-meta">ISBN: 978-631-6522-19-1</span>
+  </li>
+</ul>
+
+<h2>Libros</h2>
+<ul class="book-list">
+  <li class="book-item">
+    Grupo Luthor. 2020. <span class="book-title">Multiversos. Una introducción crítica a la teoría de los mundos ficcionales</span>. Santiago Arcos.
+    <span class="book-meta">ISBN: 978-987-3960-29-1</span>
+  </li>
+</ul>
+
+<footer>
+© 2026 Mariano Vilar
+</footer>
+
+</main>
+
+</body>
+</html>
