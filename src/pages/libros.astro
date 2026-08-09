@@ -37,7 +37,7 @@
     }
 
     main{
-      max-width:680px;
+      max-width:740px;
       width: 100%;
       margin:2rem 1.5rem;
       display:flex;
@@ -63,7 +63,7 @@
     h2{
       font-size:1.6rem;
       font-weight:600;
-      margin:2.5rem 0 1.2rem 0;
+      margin:2.5rem 0 1.5rem 0;
       color: var(--accent);
       border-bottom: 1px solid var(--line);
       padding-bottom: 0.5rem;
@@ -72,35 +72,68 @@
     .book-list {
       display: flex;
       flex-direction: column;
-      gap: 1.8rem;
+      gap: 3rem;
       margin: 0;
       padding: 0;
       list-style: none;
     }
 
     .book-item {
+      display: flex;
+      gap: 2rem;
+      align-items: flex-start;
       line-height: 1.7;
-      font-size: 1.05rem;
-      font-weight: 300;
     }
 
-    .book-title {
-      font-style: italic;
-      color: #fff;
-      font-weight: 400;
+    .book-cover {
+      width: 130px;
+      min-width: 130px;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .book-meta {
-      display: block;
-      font-size: 0.9rem;
+    .book-cover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+    }
+
+    .book-details {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .book-title-heading {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin: 0;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+
+    .book-ref {
+      font-size: 0.92rem;
       color: var(--muted);
-      margin-top: 0.3rem;
+      line-height: 1.5;
     }
 
-    hr{
-      border:none;
-      border-top:1px solid var(--line);
-      margin:2.5rem 0;
+    .book-subtitle {
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-top: 0.1rem;
+    }
+
+    .book-description {
+      font-size: 0.95rem;
+      font-weight: 300;
+      line-height: 1.6;
+      color: #d8d8e2;
+      margin: 0.4rem 0 0 0;
     }
 
     a.back-link{
@@ -129,7 +162,7 @@
 
     @media (max-width: 600px) {
       main {
-        padding: 2.5rem 2rem;
+        padding: 2.5rem 1.8rem;
         margin: 1.5rem 1rem;
       }
       h1 {
@@ -137,12 +170,23 @@
       }
       h2 {
         font-size: 1.4rem;
+        margin-top: 2rem;
+      }
+      .book-list {
+        gap: 2.5rem;
       }
       .book-item {
-        font-size: 1rem;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1.2rem;
       }
-      hr {
-        margin: 2rem 0;
+      .book-cover {
+        width: 140px;
+        min-width: 140px;
+      }
+      .book-description {
+        text-align: left;
       }
     }
   </style>
@@ -159,20 +203,54 @@
 <h2>Traducciones principales</h2>
 <ul class="book-list">
   <li class="book-item">
-    Valla, Lorenzo. 2023. <span class="book-title">Sobre el placer y el verdadero bien</span>. Edición bilingüe latín-español. Traducido por Mariano Vilar. Winograd.
-    <span class="book-meta">ISBN: 978-987-4472-19-9</span>
+    <img src="/tapa_placer.png" alt="Tapa de Sobre el placer y el verdadero bien" class="book-cover" />
+    <div class="book-details">
+      <h3 class="book-title-heading">Sobre el placer y el verdadero bien</h3>
+      <div class="book-ref">
+        Valla, Lorenzo. 2023. <em>Sobre el placer y el verdadero bien</em>. Edición bilingüe latín-español. Traducido por Mariano Vilar. Winograd. ISBN: 978-987-4472-19-9
+      </div>
+      <div class="book-subtitle">
+        De voluptate / De vero bono — 2023
+      </div>
+      <p class="book-description">
+        Escrito en forma de diálogo, <em>De voluptate / De vero bono</em> aborda una de las cuestiones centrales de la filosofía moral: qué constituye el bien supremo y qué relación existe entre virtud, utilidad y placer. A través del debate entre distintas posiciones filosóficas, con especial presencia del estoicismo, el epicureísmo y el pensamiento cristiano, Lorenzo Valla confronta las concepciones heredadas de la Antigüedad con los problemas intelectuales de su propio tiempo. La obra constituye además un testimonio fundamental de la recuperación renacentista del epicureísmo y de la particular combinación de filosofía, retórica y filología característica del humanismo italiano del siglo XV. Esta edición bilingüe ofrece el texto latino acompañado de su traducción castellana, introducción y notas.
+      </p>
+    </div>
   </li>
+
   <li class="book-item">
-    Valla, Lorenzo. 2025. <span class="book-title">Sobre el libre albedrío. Sobre la profesión de los religiosos</span>. Editado por Mariano Vilar. Las Cuarenta.
-    <span class="book-meta">ISBN: 978-631-6522-19-1</span>
+    <img src="/tapa_libre_albedrio.png" alt="Tapa de Sobre el libre albedrío" class="book-cover" />
+    <div class="book-details">
+      <h3 class="book-title-heading">Sobre el libre albedrío / Sobre la profesión de los religiosos</h3>
+      <div class="book-ref">
+        Valla, Lorenzo. 2025. <em>Sobre el libre albedrío. Sobre la profesión de los religiosos</em>. Editado por Mariano Vilar. Las Cuarenta. ISBN: 978-631-6522-19-1
+      </div>
+      <div class="book-subtitle">
+        De libero arbitrio / De professione religiosorum — 2025
+      </div>
+      <p class="book-description">
+        Esta edición reúne dos diálogos de Lorenzo Valla dedicados a cuestiones centrales de la filosofía moral y la teología del Renacimiento. En <em>De libero arbitrio</em>, Valla examina la relación entre la libertad humana y el conocimiento previo de Dios, poniendo en discusión las tensiones entre providencia, determinismo y responsabilidad moral. <em>De professione religiosorum</em>, por su parte, interroga el sentido y el valor de los votos monásticos de pobreza, castidad y obediencia, y defiende frente a ellos una concepción de la vida laica, activa y libre. Ambos textos muestran la manera en que Valla utiliza las herramientas de la retórica, la filología y los <em>studia humanitatis</em> para intervenir críticamente en debates teológicos y morales de su época.
+      </p>
+    </div>
   </li>
 </ul>
 
 <h2>Libros</h2>
 <ul class="book-list">
   <li class="book-item">
-    Grupo Luthor. 2020. <span class="book-title">Multiversos. Una introducción crítica a la teoría de los mundos ficcionales</span>. Santiago Arcos.
-    <span class="book-meta">ISBN: 978-987-3960-29-1</span>
+    <img src="/multiversos_tapa.png" alt="Tapa de Multiversos" class="book-cover" />
+    <div class="book-details">
+      <h3 class="book-title-heading">Multiversos</h3>
+      <div class="book-ref">
+        Grupo Luthor. 2020. <em>Multiversos. Una introducción crítica a la teoría de los mundos ficcionales</em>. Santiago Arcos. ISBN: 978-987-3960-29-1
+      </div>
+      <div class="book-subtitle">
+        Una introducción crítica a la teoría de los mundos ficcionales — 2020
+      </div>
+      <p class="book-description">
+        <em>Multiversos</em> propone una introducción crítica a la teoría de los mundos ficcionales y a las herramientas conceptuales que permiten estudiar cómo se construyen, funcionan y se relacionan esos mundos. El libro recupera los aportes de la teoría de los mundos posibles y los pone en diálogo con fenómenos contemporáneos que desbordan los límites tradicionales de los estudios literarios: películas, series, historietas, videojuegos, grandes franquicias y comunidades de lectores y espectadores en Internet. A partir de conceptos como mundos posibles, accesibilidad, personajes, inmersión, interacción, transmedialidad, saturación e indeterminación, el libro propone pensar la ficción más allá de un medio específico y ofrece herramientas para analizar cómo diferentes dispositivos pueden construir, expandir y conectar universos ficcionales. <br /><strong>Autores:</strong> Rodrigo Baraglia, Guadalupe Campos, Gustavo Riva, Ezequiel Vila y Mariano Vilar.
+      </p>
+    </div>
   </li>
 </ul>
 
