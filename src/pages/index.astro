@@ -90,16 +90,24 @@
     }
 
     nav{
-      display:flex;
-      flex-wrap:wrap;
-      gap:1.5rem;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.8rem 2rem;
+    }
+
+    .link-item{
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
     }
 
     a{
       color:var(--accent);
       text-decoration:none;
-      border-bottom:1px solid transparent;
+      border-bottom: 1px solid transparent;
       transition:.2s;
+      font-weight: 600;
+      align-self: flex-start;
     }
 
     a:hover{
@@ -107,8 +115,15 @@
       border-color:var(--accent-hover);
     }
 
+    .link-description{
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 300;
+      line-height: 1.45;
+    }
+
     footer{
-      margin-top:3.5rem;
+      margin-top:4rem;
       color:#666;
       font-size:.9rem;
     }
@@ -130,6 +145,10 @@
       p {
         font-size: 1.05rem;
         margin-top: 1.5rem;
+      }
+      nav {
+        grid-template-columns: 1fr;
+        gap: 1.4rem;
       }
       hr {
         margin: 2rem 0;
@@ -156,41 +175,50 @@ Mariano Vilar es doctor en Literatura por la Universidad de Buenos Aires. Es doc
 
 <nav>
 
-<a href="/libros">
-Libros y traducciones
-</a>
+  <div class="link-item">
+    <a href="/libros">Libros y traducciones</a>
+    <span class="link-description">Mis traducciones del latín renacentista y libros en coautoría</span>
+  </div>
 
-<a href="https://frioconbotas.substack.com/" target="_blank">
-Substack
-</a>
+  <div class="link-item">
+    <a href="https://frioconbotas.substack.com/" target="_blank">Substack</a>
+    <span class="link-description">Escribo ensayos breves en mi Substack</span>
+  </div>
 
-<a href="https://www.youtube.com/@hotelabismo" target="_blank">
-YouTube
-</a>
+  <div class="link-item">
+    <a href="https://www.youtube.com/@hotelabismo" target="_blank">YouTube</a>
+    <span class="link-description">Mi canal de YouTube autogestivo, "Hotel abismo", donde hago streamings y subo algunos videoensayos</span>
+  </div>
 
-<a href="http://revistaluthor.com.ar/" target="_blank">
-Revista Luthor
-</a>
+  <div class="link-item">
+    <a href="http://revistaluthor.com.ar/" target="_blank">Revista Luthor</a>
+    <span class="link-description">Revista virtual de teoría literaria. Privilegia un estilo ensayístico y sale desde 2010.</span>
+  </div>
 
-<a href="https://www.421.news/author/marianovilar/" target="_blank">
-Revista 421
-</a>
+  <div class="link-item">
+    <a href="https://www.421.news/author/marianovilar/" target="_blank">Revista 421</a>
+    <span class="link-description">Colaboro regularmente en la revista 421 sobre tecnología, filosofía y cultura popular</span>
+  </div>
 
-<a href="https://bicyt.conicet.gov.ar/fichas/p/mariano-alejandro-vilar" target="_blank">
-CONICET
-</a>
+  <div class="link-item">
+    <a href="https://bicyt.conicet.gov.ar/fichas/p/mariano-alejandro-vilar" target="_blank">CONICET</a>
+    <span class="link-description">Mi página personal en CONICET, donde figura mi CV académico</span>
+  </div>
 
-<a href="https://proyectos.investigacion.filo.uba.ar/items/show/402" target="_blank">
-Proyecto FILOCyT (IA)
-</a>
+  <div class="link-item">
+    <a href="https://proyectos.investigacion.filo.uba.ar/items/show/402" target="_blank">Proyecto FiloCYT (IA)</a>
+    <span class="link-description">Proyecto de investigación que dirijo en la UBA sobre inteligencia artificial</span>
+  </div>
 
-<a href="https://letras.filo.uba.ar/letra-y-c%C3%B3digo" target="_blank">
-Letra y código
-</a>
+  <div class="link-item">
+    <a href="https://letras.filo.uba.ar/letra-y-c%C3%B3digo" target="_blank">Letra y código (Letras UBA)</a>
+    <span class="link-description">Proyecto departamental que coordino sobre enseñanza de IA y programación en Letras UBA</span>
+  </div>
 
-<a href="https://uba.academia.edu/MarianoVilar" target="_blank">
-Academia.edu
-</a>
+  <div class="link-item">
+    <a href="https://uba.academia.edu/MarianoVilar" target="_blank">Academia.edu</a>
+    <span class="link-description">Acá encuentran varios de mis papers sobre Renacimiento</span>
+  </div>
 
 </nav>
 
