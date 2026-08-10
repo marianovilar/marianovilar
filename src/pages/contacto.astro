@@ -1,0 +1,192 @@
+---
+---
+
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto - Mariano Vilar</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --text:#f3f3f6;
+      --muted:#a6a6b8;
+      --line:rgba(255, 255, 255, 0.12);
+      --accent:#e8af74;
+      --accent-hover:#ffd09b;
+    }
+
+    *{
+      box-sizing:border-box;
+    }
+
+    body{
+      margin:0;
+      font-family:Inter,sans-serif;
+      color:var(--text);
+      background: #0a0a0c url('/background.png') no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    main{
+      max-width:680px;
+      width: 100%;
+      margin:2rem 1.5rem;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      padding:4rem 3.5rem;
+      background: rgba(10, 10, 12, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+    }
+
+    h1{
+      font-size:2.8rem;
+      font-weight:700;
+      margin:0;
+      letter-spacing:-1px;
+      line-height:1.2;
+    }
+
+    .intro-text {
+      margin-top: 2rem;
+      line-height: 1.8;
+      font-size: 1.15rem;
+      font-weight: 300;
+      color: #d8d8e2;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2.2rem;
+      margin: 3rem 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .contact-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .contact-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .contact-item a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: 0.2s;
+      font-weight: 400;
+      font-size: 1.3rem;
+      align-self: flex-start;
+    }
+
+    .contact-item a:hover {
+      color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    a.back-link{
+      color:var(--accent);
+      text-decoration:none;
+      border-bottom:1px solid transparent;
+      transition:.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.05rem;
+      font-weight: 400;
+      align-self: flex-start;
+    }
+
+    a.back-link:hover{
+      color:var(--accent-hover);
+      border-color:var(--accent-hover);
+    }
+
+    footer{
+      margin-top:3.5rem;
+      color:#666;
+      font-size:.9rem;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 2.5rem 1.8rem;
+        margin: 1.5rem 1rem;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+      .intro-text {
+        font-size: 1.05rem;
+        margin-top: 1.5rem;
+      }
+      .contact-list {
+        gap: 1.8rem;
+        margin: 2rem 0;
+      }
+      .contact-item a {
+        font-size: 1.15rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main>
+
+<a href="/" class="back-link">← Volver al inicio</a>
+
+<h1 style="margin-top: 1.5rem;">Contacto</h1>
+
+<p class="intro-text">
+  Podés contactarme por correo electrónico o encontrarme en estas redes.
+</p>
+
+<ul class="contact-list">
+  <li class="contact-item">
+    <span class="contact-label">Email</span>
+    <a href="mailto:frioconbotas@gmail.com">frioconbotas@gmail.com</a>
+  </li>
+
+  <li class="contact-item">
+    <span class="contact-label">Instagram</span>
+    <a href="https://www.instagram.com/frioconbotas/" target="_blank" rel="noopener noreferrer">@frioconbotas</a>
+  </li>
+
+  <li class="contact-item">
+    <span class="contact-label">X</span>
+    <a href="https://x.com/frioconbotas" target="_blank" rel="noopener noreferrer">@frioconbotas</a>
+  </li>
+</ul>
+
+<footer>
+© 2026 Mariano Vilar
+</footer>
+
+</main>
+
+</body>
+</html>
